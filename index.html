@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Mountain Bike Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Custom Mountain Bike Builder</h1>
+    </header>
+    <main id="app">
+        <div class="component-selector">
+            <h2>Frames</h2>
+            <div id="frames-container" class="component-options"></div>
+        </div>
+        <div class="component-selector">
+            <h2>Wheels</h2>
+            <div id="wheels-container" class="component-options"></div>
+        </div>
+        <div class="component-selector">
+            <h2>Groupsets</h2>
+            <div id="groupsets-container" class="component-options"></div>
+        </div>
+        <div id="summary">
+            <h2>Your Custom Build</h2>
+            <div id="selected-components"></div>
+            <h3>Total: $<span id="total-price">0</span></h3>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

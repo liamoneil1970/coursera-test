@@ -1,0 +1,38 @@
+{
+  "frames": [
+    {
+      "name": "Santa Cruz Nomad Carbon",
+      "price": 3200,
+      "image": "https://www.santacruzbicycles.com/files/styles/scb_product_page_hero_1_m/public/media/image_16238.jpg?itok=5_1E4X7Y"
+    },
+    {
+      "name": "Yeti SB150 Turq",
+      "price": 3800,
+      "image": "https://www.yeticycles.com/assets/images/bikes/SB150/2021/SB150-2021-hero-C-turq.jpg"
+    }
+  ],
+  "wheels": [
+    {
+      "name": "ENVE M730",
+      "price": 2500,
+      "image": "https://www.enve.com/wp-content/uploads/2018/03/M730-29-Boost-Centerlock-Front-Wheel-1.jpg"
+    },
+    {
+      "name": "Industry Nine Enduro 305",
+      "price": 1400,
+      "image": "https://industrynine.com/wp-content/uploads/2020/09/Enduro-305-v3-wheelset-black-1.jpg"
+    }
+  ],
+  "groupsets": [
+    {
+      "name": "SRAM XX1 Eagle AXS",
+      "price": 2000,
+      "image": "https://www.sram.com/globalassets/image-categories/brand/sram/axs/xx1-eagle-axs/xx1-eagle-axs-groupset.jpg"
+    },
+    {
+      "name": "Shimano XTR M9100",
+      "price": 1500,
+      "image": "https://bike.shimano.com/content/dam/product-info/fc/mtb/xtr-m9100/xtr-m9100-12s-groupset.jpg"
+    }
+  ]
+}
